@@ -1,0 +1,446 @@
+[
+  {
+    "id": 1,
+    "slug": "bugatti-chiron-super-sport",
+    "name": "Bugatti Chiron Super Sport",
+    "brand": "Bugatti",
+    "price": 159000000,
+    "category": "Hypercar",
+    "image": "images/Bugatti.jpg",
+    "badge": "Exclusivo",
+    "shortDescription": "O pináculo da engenharia automobilística. 1600 CV que desafiam a física.",
+    "description": "O Bugatti Chiron Super Sport representa o cume absoluto da engenharia automotiva. Com seu motor W16 quadri-turbo de 8.0 litros, este hipercarro redefine os limites do desempenho.",
+    "specs": {
+      "Motor": "W16 - 8.0L Quad-Turbo",
+      "Potência": "1.600 CV",
+      "Torque": "1.600 Nm",
+      "0 a 100 km/h": "2,4 segundos",
+      "Velocidade Máxima": "440 km/h",
+      "Tração": "AWD",
+      "Câmbio": "DSG 7 marchas",
+      "Peso": "1.995 kg",
+      "Ano": "2023",
+      "País de Origem": "França"
+    },
+    "features": [
+      "Carroceria em fibra de carbono aerodinâmica",
+      "Suspensão adaptativa com controle ativo",
+      "Sistema de freio cerâmico de alta performance",
+      "Interior em couro italiano personalizado",
+      "Sistema de telemetria integrado",
+      "Modos de condução: EB, Autobahn, Handling, Lift, Top Speed"
+    ],
+    "reviews": [
+      { "author": "Rodrigo M.", "rating": 5, "comment": "Uma experiência absolutamente surreal. Nunca dirigei nada igual na minha vida." },
+      { "author": "Carla F.", "rating": 5, "comment": "Perfeição em forma de carro. O acabamento interno é de outro mundo." },
+      { "author": "André T.", "rating": 5, "comment": "420 km/h na pista e absolutamente estável. Obra-prima da engenharia." }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "mclaren-750s",
+    "name": "McLaren 750S",
+    "brand": "McLaren",
+    "price": 89900000,
+    "category": "Supercar",
+    "image": "images/McLaren.jpg",
+    "badge": "Novo 2024",
+    "shortDescription": "750 CV de pura adrenalina britânica. O mais leve e mais rápido da categoria.",
+    "description": "O McLaren 750S é a evolução máxima da linhagem Super Series. Com carroceria reprojeitada e motor biturbo V8 aprimorado, entrega performance de pista com usabilidade cotidiana.",
+    "specs": {
+      "Motor": "V8 - 4.0L Twin-Turbo",
+      "Potência": "750 CV",
+      "Torque": "800 Nm",
+      "0 a 100 km/h": "2,8 segundos",
+      "Velocidade Máxima": "332 km/h",
+      "Tração": "RWD",
+      "Câmbio": "SSG 7 marchas",
+      "Peso": "1.389 kg",
+      "Ano": "2024",
+      "País de Origem": "Reino Unido"
+    },
+    "features": [
+      "Estrutura monocoque em carbono (MonoCell III)",
+      "Suspensão hidráulica com amortecimento ativo",
+      "Freios cerâmicos carbono de série",
+      "Pneus Pirelli P Zero Trofeo R de série",
+      "Dihedral doors (portas em asa de gaivota)",
+      "Modos: Comfort, Sport, Track, Variable Drift Control"
+    ],
+    "reviews": [
+      { "author": "Felipe S.", "rating": 5, "comment": "Comunicação com a estrada excepcional. O McLaren fala com você enquanto dirige." },
+      { "author": "Bianca R.", "rating": 4, "comment": "Performance incrível, mas queria mais espaço no porta-malas." },
+      { "author": "Gustavo L.", "rating": 5, "comment": "Na pista é imbatível para o preço. Simplesmente o melhor supercar britânico." }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "porsche-911-gt2rs",
+    "name": "Porsche 911 GT2 RS",
+    "brand": "Porsche",
+    "price": 97500000,
+    "category": "Supercar",
+    "image": "images/Porsche.jpg",
+    "badge": "Edição Limitada",
+    "shortDescription": "O 911 mais poderoso e extremo jamais produzido. 700 CV de pura perfeição alemã.",
+    "description": "O 911 GT2 RS é o carro mais violento e extremo que a Porsche já produziu para uso em vias públicas. Motor boxer 6 cilindros biturbo traseiro, carroceria em magnésio e carbono, e tecnologia direta do GT3 RS.",
+    "specs": {
+      "Motor": "Flat-6 - 3.8L Twin-Turbo",
+      "Potência": "700 CV",
+      "Torque": "750 Nm",
+      "0 a 100 km/h": "2,7 segundos",
+      "Velocidade Máxima": "340 km/h",
+      "Tração": "RWD",
+      "Câmbio": "PDK 7 marchas",
+      "Peso": "1.470 kg",
+      "Ano": "2023",
+      "País de Origem": "Alemanha"
+    },
+    "features": [
+      "Teto, capô e asas em fibra de magnésio/carbono",
+      "Difusor traseiro ativo com asa fixa",
+      "Sistema PDRS (Porsche Dynamic Chassis Control)",
+      "Freios cerâmicos PCCB de 410mm",
+      "Pneus Michelin Pilot Sport Cup 2R exclusivos",
+      "Banco RS Weissach em fibra de carbono"
+    ],
+    "reviews": [
+      { "author": "Marcos V.", "rating": 5, "comment": "Nürburgring em 6:47. Isso diz tudo sobre este carro." },
+      { "author": "Juliana P.", "rating": 5, "comment": "Brutalidade controlada. Para Porsche conseguiu fazer isso é arte." },
+      { "author": "Paulo H.", "rating": 5, "comment": "O melhor 911 de todos os tempos. Performance absurda com precisão cirúrgica." }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "ferrari-sf90-stradale",
+    "name": "Ferrari SF90 Stradale",
+    "brand": "Ferrari",
+    "price": 98000000,
+    "category": "Hypercar",
+    "image": "images/Ferrari.jpg",
+    "badge": "Plug-in Hybrid",
+    "shortDescription": "1.000 CV de síntese entre tradição Ferrari e tecnologia híbrida de F1.",
+    "description": "O SF90 Stradale é o primeiro Ferrari de produção serial com sistema híbrido plug-in. Combinando o motor V8 biturbo com três motores elétricos, entrega 1.000 CV e tecnologia direta da Fórmula 1.",
+    "specs": {
+      "Motor": "V8 - 4.0L Twin-Turbo + 3 Motores Elétricos (PHEV)",
+      "Potência": "1.000 CV (combinado)",
+      "Torque": "900 Nm",
+      "0 a 100 km/h": "2,5 segundos",
+      "Velocidade Máxima": "340 km/h",
+      "Tração": "AWD (4WD)",
+      "Câmbio": "F1 DCT 8 marchas",
+      "Peso": "1.570 kg",
+      "Ano": "2024",
+      "País de Origem": "Itália"
+    },
+    "features": [
+      "Modo elétrico puro até 135 km/h (25 km de autonomia)",
+      "eManettino com 4 modos de condução",
+      "Sistema de vetor de torque elétrico no eixo dianteiro",
+      "Aerodinâmica ativa com difusor e spoiler variáveis",
+      "Head-up Display com realidade aumentada",
+      "Interior em fibra de carbono com Daytona Seats opcionais"
+    ],
+    "reviews": [
+      { "author": "Roberto C.", "rating": 5, "comment": "O futuro da Ferrari chegou. Tecnologia de F1 que você pode dirigir todo dia." },
+      { "author": "Marina L.", "rating": 5, "comment": "Sonoro do V8 + aceleração elétrica instantânea. Uma experiência única." },
+      { "author": "Thiago B.", "rating": 4, "comment": "Excepcional em tudo. Só acho que podia ter mais autonomia elétrica." }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "lamborghini-revuelto",
+    "name": "Lamborghini Revuelto",
+    "brand": "Lamborghini",
+    "price": 86000000,
+    "category": "Hypercar",
+    "image": "images/Lamborgini.jpg",
+    "badge": "V12 Híbrido",
+    "shortDescription": "1.015 CV do lendário V12 Lamborghini, agora eletrificado. O touro mais feroz de sempre.",
+    "description": "O Revuelto substitui o lendário Aventador com um sistema híbrido plug-in completamente novo. Mantém o icônico motor V12 aspirado mas adiciona três motores elétricos para 1.015 CV totais.",
+    "specs": {
+      "Motor": "V12 - 6.5L Aspirado + 3 Motores Elétricos (PHEV)",
+      "Potência": "1.015 CV (combinado)",
+      "Torque": "730 Nm (+ torque elétrico)",
+      "0 a 100 km/h": "2,5 segundos",
+      "Velocidade Máxima": "350 km/h",
+      "Tração": "AWD",
+      "Câmbio": "ISR 8 marchas",
+      "Peso": "1.772 kg",
+      "Ano": "2024",
+      "País de Origem": "Itália"
+    },
+    "features": [
+      "Motor V12 aspirado com giro até 9.500 rpm",
+      "Modo elétrico puro para 0 emissões",
+      "Carroceria em fibra de carbono com design futurístico",
+      "Suspensão magnética ativa (MRC)",
+      "Sistema de vetor de torque nas 4 rodas",
+      "Cockpit digital com 3 ecrãs e HMI de nova geração"
+    ],
+    "reviews": [
+      { "author": "Lucas A.", "rating": 5, "comment": "O uivo do V12 a 9.000 rpm é o melhor som que já ouvi em minha vida." },
+      { "author": "Fernanda K.", "rating": 5, "comment": "Design absolutamente radical. Para na rua, as pessoas param tudo para olhar." },
+      { "author": "Diego M.", "rating": 5, "comment": "Melhor Lamborghini já feito. O híbrido não tirou nada da essência." }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "dodge-durango-srt-hellcat",
+    "name": "Dodge Durango SRT Hellcat",
+    "brand": "Dodge",
+    "price": 82000000,
+    "category": "SUV de Alto Desempenho",
+    "image": "images/Dodge.jpg",
+    "badge": "7 Lugares",
+    "shortDescription": "O SUV mais potente do mundo. 710 CV com capacidade para 7 passageiros.",
+    "description": "O Durango SRT Hellcat combina o impossível: é um SUV de 7 lugares com o legendário motor HEMI Hellcat de 6.2 litros superalimentado. 710 CV em um veículo familiar.",
+    "specs": {
+      "Motor": "HEMI V8 - 6.2L Supercharged",
+      "Potência": "710 CV",
+      "Torque": "875 Nm",
+      "0 a 100 km/h": "3,5 segundos",
+      "Velocidade Máxima": "290 km/h",
+      "Tração": "AWD",
+      "Câmbio": "TorqueFlite 8 marchas",
+      "Peso": "2.574 kg",
+      "Ano": "2023",
+      "País de Origem": "EUA"
+    },
+    "features": [
+      "Motor supercharged de 6.2L com sopradorr Roots de 2,7L",
+      "Suspensão adaptativa de 3 alturas",
+      "Sistema Brembo com pinças de 6 pistões",
+      "Interior em couro Nappa Laguna com costuras laranja",
+      "Performance Pages com dados de pista em tempo real",
+      "Modos: Auto, Sport, Track, Snow, Tow, Custom"
+    ],
+    "reviews": [
+      { "author": "Caio F.", "rating": 5, "comment": "Leva a família toda e ainda humilha esportivos na saída do sinal." },
+      { "author": "Patrícia N.", "rating": 4, "comment": "Consumo alto mas quem compra isso sabe o que quer. Absolutamente brutal." },
+      { "author": "Henrique S.", "rating": 5, "comment": "Melhor compra da minha vida. Nada tem o rugido desse V8." }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "toyota-supra-a90",
+    "name": "Toyota GR Supra A90",
+    "brand": "Toyota",
+    "price": 5880000,
+    "category": "Sport Coupé",
+    "image": "images/Supra.jpg",
+    "badge": "Ícone JDM",
+    "shortDescription": "A lenda japonesa ressurge. 387 CV e o DNA do mais icônico esportivo japonês.",
+    "description": "O GR Supra A90 marca o retorno de uma lenda. Com motor BMW B58 inline-6, carroceria de carbono e chassi otimizado para performance, o Supra cumpre a promessa de ser o esportivo japonês mais icônico.",
+    "specs": {
+      "Motor": "Inline-6 - 3.0L Turbo (BMW B58)",
+      "Potência": "387 CV",
+      "Torque": "500 Nm",
+      "0 a 100 km/h": "3,9 segundos",
+      "Velocidade Máxima": "250 km/h (limitada)",
+      "Tração": "RWD",
+      "Câmbio": "Automático de 8 marchas ZF",
+      "Peso": "1.524 kg",
+      "Ano": "2024",
+      "País de Origem": "Áustria/Japão"
+    },
+    "features": [
+      "Diferencial de deslizamento limitado (LSD) ativo traseiro",
+      "Chassi com rigidez torsional 2,5x maior que o predecessor",
+      "Sistema de controle de vetor de torque traseiro",
+      "Teto panorâmico fixo em fibra de carbono",
+      "Display digital de 8,8\" com CarPlay nativo",
+      "Modo Track com controle de tração desligável"
+    ],
+    "reviews": [
+      { "author": "Gabriel T.", "rating": 5, "comment": "Melhor esportivo por esse valor no brasil. Diversão garantida." },
+      { "author": "Natalia V.", "rating": 4, "comment": "Sonho realizado. O inline-6 tem um som incrível no escapamento esportivo." },
+      { "author": "Rafael O.", "rating": 5, "comment": "Na pista é imbatível. O chassi BMW fez muito bem ao Supra." }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "mazda-mx5",
+    "name": "Mazda MX-5 Miata RF",
+    "brand": "Mazda",
+    "price": 71800000,
+    "category": "Roadster",
+    "image": "images/Mazda.jpg",
+    "badge": "Roadster Puro",
+    "shortDescription": "Leveza e alegria de dirigir em estado puro. O roadster mais vendido da história.",
+    "description": "O MX-5 Miata RF (Retractable Fastback) é o roadster mais puro do mercado. Com apenas 990 kg e filosofia Jinba Ittai (cavaleiro e cavalo como um só), oferece a experiência de condução mais comunicativa do segmento.",
+    "specs": {
+      "Motor": "Inline-4 - 2.0L SkyActiv-G",
+      "Potência": "184 CV",
+      "Torque": "205 Nm",
+      "0 a 100 km/h": "6,5 segundos",
+      "Velocidade Máxima": "225 km/h",
+      "Tração": "RWD",
+      "Câmbio": "Manual 6 marchas",
+      "Peso": "990 kg",
+      "Ano": "2024",
+      "País de Origem": "Japão"
+    },
+    "features": [
+      "Teto retrátil elétrico tipo fastback",
+      "Filosofia de projeto 'Jinba Ittai'",
+      "Suspensão dianteira MacPherson e traseira multilink",
+      "Diferencial Sport Bilstein exclusivo",
+      "Volante em couro com controles integrados",
+      "Sistema i-Activsense de segurança ativa"
+    ],
+    "reviews": [
+      { "author": "Beatriz C.", "rating": 5, "comment": "Nenhum carro me dá tanta alegria de dirigir. É puro prazer." },
+      { "author": "Vinícius L.", "rating": 5, "comment": "O melhor manual do mercado. Leveza e precisão que carros mais potentes não têm." },
+      { "author": "Camila R.", "rating": 4, "comment": "Espaço interno limitado mas a experiência de condução compensa tudo." }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "honda-civic-type-r",
+    "name": "Honda Civic Type R",
+    "brand": "Honda",
+    "price": 63200000,
+    "category": "Hot Hatch",
+    "image": "images/Honda.jpg",
+    "badge": "Recorde Nürburgring",
+    "shortDescription": "O hatch mais rápido do Nürburgring. 330 CV com tração dianteira e sem turbo-lag.",
+    "description": "O Honda Civic Type R FL5 é o hot hatch definitivo. Detentor do recorde do Nürburgring para carros de tração dianteira, combina 330 CV com manuseio cirúrgico e praticidade de um hatchback.",
+    "specs": {
+      "Motor": "Inline-4 - 2.0L VTEC Turbo (K20C1)",
+      "Potência": "330 CV",
+      "Torque": "420 Nm",
+      "0 a 100 km/h": "5,1 segundos",
+      "Velocidade Máxima": "275 km/h",
+      "Tração": "FWD",
+      "Câmbio": "Manual 6 marchas",
+      "Peso": "1.430 kg",
+      "Ano": "2024",
+      "País de Origem": "Japão/Reino Unido"
+    },
+    "features": [
+      "Recorde do Nürburgring para FWD: 7:44.881",
+      "Diferencial de deslizamento limitado mecânico frontal",
+      "Suspensão adaptativa com 3 modos (Comfort/Sport/+R)",
+      "Freios Brembo de 4 pistões na dianteira",
+      "Assentos Recarro em camurça com apoio lateral extremo",
+      "Modo +R com controles de estabilidade ajustáveis"
+    ],
+    "reviews": [
+      { "author": "Luan M.", "rating": 5, "comment": "Absurdo o que a Honda fez. Bate em muito esportivo que custa o dobro." },
+      { "author": "Aline P.", "rating": 5, "comment": "Interior esportivo incrível. Assentos Recaro são perfeitos para pista." },
+      { "author": "Danilo F.", "rating": 5, "comment": "O manual perfeito. Cada troca de marcha é uma satisfação." }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "bmw-i8",
+    "name": "BMW i8 Roadster",
+    "brand": "BMW",
+    "price": 87800000,
+    "category": "Sport Híbrido",
+    "image": "images/BMW.jpg",
+    "badge": "Visão do Futuro",
+    "shortDescription": "O esportivo híbrido mais futurístico já criado. Design de ficção científica com tecnologia de amanhã.",
+    "description": "O BMW i8 Roadster é uma obra-prima do design futurista. Seu sistema híbrido combina motor elétrico com três cilindros turbo para uma performance surpreendente com emissões mínimas.",
+    "specs": {
+      "Motor": "Inline-3 - 1.5L TwinPower Turbo + Motor Elétrico (PHEV)",
+      "Potência": "374 CV (combinado)",
+      "Torque": "570 Nm",
+      "0 a 100 km/h": "4,6 segundos",
+      "Velocidade Máxima": "250 km/h (limitada)",
+      "Tração": "AWD (xDrive)",
+      "Câmbio": "Automático de 6 marchas",
+      "Peso": "1.595 kg",
+      "Ano": "2023",
+      "País de Origem": "Alemanha"
+    },
+    "features": [
+      "Estrutura LifeDrive com módulo de carbono (CFRP)",
+      "Portas diedro como no Lamborghini",
+      "Modo elétrico puro até 120 km/h (50 km autonomia)",
+      "Teto retrátil de tecido elétrico",
+      "Display BMW iDrive de 10,25\"",
+      "Modos: Comfort, Sport, eDrive, Eco Pro"
+    ],
+    "reviews": [
+      { "author": "Eduardo B.", "rating": 5, "comment": "O carro mais bonito que já existiu. Atrai olhares de todo mundo." },
+      { "author": "Renata S.", "rating": 4, "comment": "Tecnologia impressionante. Só queria mais potência do motor a combustão." },
+      { "author": "Sérgio A.", "rating": 5, "comment": "Carro de outro planeta. A BMW criou algo único e inesquecível." }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "mercedes-amg-g63",
+    "name": "Mercedes-AMG G63",
+    "brand": "Mercedes-AMG",
+    "price": 85000000,
+    "category": "SUV de Alto Desempenho",
+    "image": "images/Mercedes.jpg",
+    "badge": "Ícone Indomável",
+    "shortDescription": "O SUV mais lendário do mundo com coração AMG. 585 CV de brutalidade refinada.",
+    "description": "O Mercedes-AMG G63 combina a silhueta quadrada e icónica da Classe G com o coração de um superdesportivo. O motor biturbo V8 de 4.0 litros da AMG entrega 585 CV com um som rouco e inconfundível, enquanto o interior é um luxo absoluto.",
+    "specs": {
+      "Motor": "V8 - 4.0L Biturbo AMG",
+      "Potência": "585 CV",
+      "Torque": "850 Nm",
+      "0 a 100 km/h": "4,5 segundos",
+      "Velocidade Máxima": "220 km/h (limitada)",
+      "Tração": "AWD (4MATIC)",
+      "Câmbio": "AMG Speedshift TCT 9G",
+      "Peso": "2.560 kg",
+      "Ano": "2024",
+      "País de Origem": "Alemanha/Áustria"
+    },
+    "features": [
+      "Motor AMG V8 Biturbo com som característico",
+      "Três diferencias bloqueáveis de série",
+      "Suspensão AMG com regulação de amortecimento (ADS+)",
+      "Interior AMG Performance com Nappa e microfibra",
+      "Sistema AMG DYNAMIC SELECT com 5 modos de condução",
+      "Ecrã MBUX de 12.3\" duplo com AMG Track Pace"
+    ],
+    "reviews": [
+      { "author": "António M.", "rating": 5, "comment": "A combinação perfeita entre brutalidade off-road e luxo de alta gama." },
+      { "author": "Sofia R.", "rating": 5, "comment": "O som do V8 a arrancar é sublime. Carro com uma presença impressionante." },
+      { "author": "Carlos F.", "rating": 4, "comment": "Consumo elevado mas para quem o compra isso é o menor dos problemas." }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "audi-abt-xgt",
+    "name": "Audi ABT XGT",
+    "brand": "Audi",
+    "price": 195000000,
+    "category": "Supercar",
+    "image": "images/Audi.jpg",
+    "badge": "ABT Exclusivo",
+    "shortDescription": "A visão mais radical da Audi em colaboração com a ABT. Um supercar de pista para a estrada.",
+    "description": "O Audi ABT XGT é uma criação exclusiva nascida da parceria entre a Audi Sport e a lendária preparadora ABT Sportsline. Com base no R8 LMS GT2 de competição, este é um dos Audis mais extremos e exclusivos já produzidos, limitado a apenas 23 unidades mundiais.",
+    "specs": {
+      "Motor": "V10 - 5.2L FSI Aspirado",
+      "Potência": "620 CV",
+      "Torque": "560 Nm",
+      "0 a 100 km/h": "3,2 segundos",
+      "Velocidade Máxima": "320 km/h",
+      "Tração": "RWD",
+      "Câmbio": "Sequential 6 marchas (paddles)",
+      "Peso": "1.570 kg",
+      "Ano": "2023",
+      "País de Origem": "Alemanha"
+    },
+    "features": [
+      "Edição limitada a 23 unidades mundiais",
+      "Carroceria integralmente em fibra de carbono seco",
+      "Asa traseira ativa de nível GT2 de competição",
+      "Interior de competição com sistema HANS e extintor",
+      "Motor V10 aspirado com giro até 8.700 rpm",
+      "Aerodinâmica ABT Racing com downforce de 600 kg"
+    ],
+    "reviews": [
+      { "author": "Miguel P.", "rating": 5, "comment": "Já dirigi muitos supercarros, mas o XGT é uma peça de arte automóvel. Absolutamente radical." },
+      { "author": "Inês L.", "rating": 5, "comment": "O V10 aspirado da Audi a 8.000 rpm é a melhor música já feita pelo homem." },
+      { "author": "Rui C.", "rating": 5, "comment": "Exclusividade total. Saber que existem apenas 23 no mundo torna-o ainda mais especial." }
+    ]
+  }
+]

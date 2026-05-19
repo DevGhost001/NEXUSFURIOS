@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NexuFurios – A loja definitiva de carros esportivos e hipercars. Bugatti, Ferrari, Lamborghini, McLaren e muito mais." />
+  <title>NexusFurios | Carros Esportivos de Luxo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">NEXUS<span class="accent">FURIOS</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active">Início</a>
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-cart" id="cartBtn" aria-label="Carrinho" onclick="window.location.href='cart.html'">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div style="background-image:url(images/Honda2.jpg) ;" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Exclusividade em Movimento</p>
+      <h1 class="hero-title">A Melhor Seleção de<br /><span class="gradient-text">Carros Esportivos</span></h1>
+      <p class="hero-desc">Hipercars, supercars e esportivos icônicos. Encontre a máquina dos seus sonhos com a curadoria NexuFurios.</p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+        <a href="#sobre" class="btn-secondary">Saiba Mais</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Modelos Exclusivos</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Garantia de Origem</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5★</span><span class="stat-label">Satisfação do Cliente</span></div>
+      </div>
+    </div>
+    <!--<div class="hero-scroll-indicator">
+      <span>Role para baixo</span>
+      <div class="scroll-arrow"></div>
+    </div>-->
+  </section>
+
+  <!-- ===== CATEGORIES FILTER ===== -->
+  <section class="filter-section" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Nosso Estoque</p>
+        <h2 class="section-title">Catálogo Exclusivo</h2>
+        <p class="section-desc">Performance, design e tecnologia de ponta. Cada carro é uma obra-prima.</p>
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">Todos</button>
+        <button class="filter-tab" data-filter="Hypercar">Hypercar</button>
+        <button class="filter-tab" data-filter="Supercar">Supercar</button>
+        <button class="filter-tab" data-filter="Sport Coupé">Sport Coupé</button>
+        <button class="filter-tab" data-filter="Hot Hatch">Hot Hatch</button>
+        <button class="filter-tab" data-filter="Roadster">Roadster</button>
+        <button class="filter-tab" data-filter="SUV de Alto Desempenho">SUV</button>
+        <button class="filter-tab" data-filter="Sport Híbrido">Híbrido</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT GRID ===== -->
+  <section class="products-section">
+    <div class="container">
+      <div class="products-grid" id="productsGrid">
+        <!-- Cards injetados via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about-section" id="sobre">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-eyebrow">Quem Somos</p>
+        <h2 class="section-title">A NexuFurios</h2>
+        <p>Somos a plataforma de referência para quem busca os carros esportivos mais exclusivos do mundo. Curadoria especializada, transparência total e suporte dedicado do início ao fim da sua compra.</p>
+        <ul class="about-list">
+          <li>✅ Veículos importados com documentação completa</li>
+          <li>✅ Avaliação e test-drive garantidos</li>
+          <li>✅ Financiamento com as melhores taxas do mercado</li>
+          <li>✅ Entrega em todo o território nacional</li>
+        </ul>
+        <a href="#catalogo" class="btn-primary">Explorar Catálogo</a>
+      </div>
+      <div class="about-visual">
+        <div class="about-card-stack">
+          <div class="ac ac1">🏎️</div>
+          <div class="ac ac2">⚡</div>
+          <div class="ac ac3">🏆</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">NEXU<span class="accent">FURIOS</span></span>
+        <p>A loja dos amantes de velocidade.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="index.html">Início</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#sobre">Sobre Nós</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p>📧 contato@nexufurios.com</p>
+        <p>📞 +244 987654321</p>
+        <p>📍 Luanda - Angola</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 NexuFurios. Todos os direitos reservados. Feito por Aníbal com ❤️ para amantes de velocidade.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

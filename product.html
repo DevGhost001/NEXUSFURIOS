@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Detalhes do produto – NexuFurios, loja de carros esportivos de luxo." />
+  <title>Detalhes do Produto | NexuFurios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/product.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">NEXU<span class="accent">FURIOS</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="index.html#catalogo" class="nav-link">Catálogo</a>
+        <a href="index.html#sobre" class="nav-link">Sobre</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-cart" id="cartBtn" aria-label="Carrinho" onclick="window.location.href='cart.html'">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== LOADING STATE ===== -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-spinner"></div>
+    <p>Carregando dados do veículo...</p>
+  </div>
+
+  <!-- ===== DETAIL PAGE ===== -->
+  <main class="detail-main" id="detailMain" style="display:none;">
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="breadcrumb">
+          <a href="index.html">Início</a>
+          <span class="bc-sep">›</span>
+          <a href="index.html#catalogo">Catálogo</a>
+          <span class="bc-sep">›</span>
+          <span class="bc-current" id="bcCurrent">Produto</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Hero Product -->
+    <section class="product-hero-section">
+      <div class="container product-hero-grid">
+        <!-- Image -->
+        <div class="product-image-block" id="productImageBlock">
+          <div class="product-image-main">
+            <div class="product-image-placeholder-large" id="imgPlaceholderLarge"></div>
+            <img id="productMainImg" src="" alt="" />
+          </div>
+          <div class="product-badge-large" id="productBadgeLarge"></div>
+        </div>
+
+        <!-- Info -->
+        <div class="product-info-block">
+          <span class="product-category-tag" id="productCategory"></span>
+          <p class="product-brand-label" id="productBrand"></p>
+          <h1 class="product-title" id="productName"></h1>
+          <p class="product-short-desc" id="productShortDesc"></p>
+
+          <div class="product-price-block">
+            <span class="price-label-lg">Preço</span>
+            <span class="price-value-lg" id="productPrice"></span>
+          </div>
+
+          <div class="product-actions">
+            <button class="btn-primary btn-buy" id="btnBuy">🛒 Adicionar ao Carrinho</button>
+            <button class="btn-secondary btn-contact" id="btnContact">💬 Consultar</button>
+          </div>
+
+          <!-- Quick specs preview -->
+          <div class="quick-specs-row" id="quickSpecsRow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabs Navigation -->
+    <section class="tabs-section">
+      <div class="container">
+        <div class="tabs-nav" id="tabsNav">
+          <button class="tab-btn active" data-tab="specs">📊 Especificações</button>
+          <button class="tab-btn" data-tab="features">✨ Equipamentos</button>
+          <button class="tab-btn" data-tab="reviews">⭐ Avaliações</button>
+          <button class="tab-btn" data-tab="desc">📝 Descrição</button>
+        </div>
+
+        <!-- Tab: Specs -->
+        <div class="tab-content active" id="tab-specs">
+          <div class="table-wrapper">
+            <table class="specs-table" id="specsTable">
+              <thead>
+                <tr>
+                  <th>Especificação</th>
+                  <th>Valor</th>
+                </tr>
+              </thead>
+              <tbody id="specsTableBody">
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab: Features -->
+        <div class="tab-content" id="tab-features">
+          <div class="features-grid" id="featuresGrid"></div>
+        </div>
+
+        <!-- Tab: Reviews -->
+        <div class="tab-content" id="tab-reviews">
+          <div class="reviews-header" id="reviewsHeader"></div>
+          <div class="reviews-list" id="reviewsList"></div>
+        </div>
+
+        <!-- Tab: Description -->
+        <div class="tab-content" id="tab-desc">
+          <div class="desc-block">
+            <p id="productFullDesc"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related / Back -->
+    <section class="back-section">
+      <div class="container" style="text-align:center; padding: 60px 0;">
+        <p style="color:var(--text-secondary); margin-bottom: 20px;">Quer explorar mais opções?</p>
+        <a href="index.html#catalogo" class="btn-primary">← Ver todo o catálogo</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== ERROR STATE ===== -->
+  <div class="page-error" id="pageError" style="display:none;">
+    <div class="container" style="text-align:center; padding: 160px 24px;">
+      <div style="font-size:5rem; margin-bottom:20px;">🏎️💨</div>
+      <h1 style="font-size:2rem; margin-bottom:12px;">Produto não encontrado</h1>
+      <p style="color:var(--text-secondary); margin-bottom:32px;">O veículo que procura não existe no nosso catálogo.</p>
+      <a href="index.html" class="btn-primary">Voltar à loja</a>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">NEXU<span class="accent">FURIOS</span></span>
+        <p>A loja dos amantes de velocidade.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="index.html">Início</a>
+        <a href="index.html#catalogo">Catálogo</a>
+        <a href="index.html#sobre">Sobre Nós</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p>📧 contato@nexufurios.com</p>
+        <p>📞 +244 987654321</p>
+        <p>📍 Luanda - Angola</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 NexuFurios. Todos os direitos reservados. Feito por Aníbal com ❤️ para amantes de velocidade.</p>
+    </div>
+  </footer>
+
+  <script src="js/product.js"></script>
+</body>
+</html>

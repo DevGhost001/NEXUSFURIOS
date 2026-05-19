@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Carrinho de compras – NexuFurios, loja de carros esportivos de luxo." />
+  <title>Carrinho | NexuFurios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/cart.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">NEXUS<span class="accent">FURIOS</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="index.html#catalogo" class="nav-link">Catálogo</a>
+        <a href="index.html#sobre" class="nav-link">Sobre</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-cart active-page" id="cartBtn" aria-label="Carrinho" onclick="window.location.href='cart.html'">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CART PAGE ===== -->
+  <main class="cart-main">
+
+    <!-- Page Header -->
+    <section class="cart-header-section">
+      <div class="container">
+        <p class="section-eyebrow">Minha Seleção</p>
+        <h1 class="section-title">Carrinho de Compras</h1>
+        <p class="section-desc">Revise os veículos selecionados e finalize o seu pedido.</p>
+      </div>
+    </section>
+
+    <!-- Cart Content -->
+    <section class="cart-content-section">
+      <div class="container cart-layout">
+
+        <!-- Cart Items -->
+        <div class="cart-items-col">
+          <div id="cartItemsContainer">
+            <!-- Items injected by JS -->
+          </div>
+
+          <!-- Empty State -->
+          <div class="cart-empty" id="cartEmpty" style="display:none;">
+            <div class="empty-cart-icon">🛒</div>
+            <h2>O seu carrinho está vazio</h2>
+            <p>Adicione veículos do catálogo para começar a sua seleção.</p>
+            <a href="index.html#catalogo" class="btn-primary">Ver Catálogo</a>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <aside class="cart-summary-col" id="cartSummaryCol">
+          <div class="order-summary-card">
+            <h2 class="summary-title">Resumo do Pedido</h2>
+
+            <div class="summary-lines" id="summaryLines">
+              <!-- Injected by JS -->
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-total-row">
+              <span class="summary-total-label">Total a Pagar</span>
+              <span class="summary-total-value" id="summaryTotal">0 Kz</span>
+            </div>
+
+            <div class="summary-note">
+              <span>💬</span>
+              <span>Ao clicar em <strong>Finalizar Compra</strong>, você será redirecionado para o nosso WhatsApp com os detalhes do pedido.</span>
+            </div>
+
+            <button class="btn-checkout" id="btnCheckout" onclick="checkout()">
+              <span>💬 Finalizar Compra via WhatsApp</span>
+            </button>
+
+            <a href="index.html#catalogo" class="btn-continue">← Continuar Comprando</a>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">NEXU<span class="accent">FURIOS</span></span>
+        <p>A loja dos amantes de velocidade.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="index.html">Início</a>
+        <a href="index.html#catalogo">Catálogo</a>
+        <a href="index.html#sobre">Sobre Nós</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p>📧 contato@nexufurios.com</p>
+        <p>📞 +244 987654321</p>
+        <p>📍 Angola</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 NexuFurios. Todos os direitos reservados. Feito por Aníbal com ❤️ para amantes de velocidade.</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
